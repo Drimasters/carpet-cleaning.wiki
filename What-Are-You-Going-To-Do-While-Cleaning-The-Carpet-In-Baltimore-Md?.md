@@ -1,0 +1,18 @@
+![Carpet Cleaning Services In Baltimore MD](http://www.drimasters.net/sites/default/files/images/blogs/featured-images/What-are-you-going-to-do-while-cleaning-the-carpet-in-Baltimore-MD.jpg)
+
+Whenever you are at home, and planning for DIY on carpet cleaning all by yourself, there are several points that you need to take care of before you take up such a hectic project. There are some preparatory steps, as well as steps during the cleaning process, which you need to be mindful of when cleaning your rug. So today, we will take a look at what you are going to do while cleaning the carpet at home. Read on to find out more.
+
+**Keep these 5 Steps in your mind before cleaning the carpet.**
+Whatever your cleaning needs may be – removing stains or simple cleaning – the very first point that you need to do is decide whether the material of the carpet is colorfast or not. If the answer is yes, then you don't stand the risk of facing discoloration or fading in the carpet. This type of decision making can also help you to determine what type of cleaning method you need to make use of as well as the kind of detergent you will use during the cleaning process.
+
+To make sure that you have done the right thing, try to find a cutting from the carpet or a single corner that cannot be seen easily, and test out the detergent or washing solution you want to use. Apply the stain remover or the cleaning agent with a damp cloth on this portion of the carpet and leave it in this state for about an hour. When this time elapses, use a dry cloth and blot the dampened area to absorb the cleaning agent. If you see any discoloration on the carpet or any extra color on the blotting material, then you need to use a different cleaning solution that does cause a color loss in your carpet.
+
+In such a situation, using organic and environmentally-friendly cleaning agents might seem to be the perfect solution for cleaning your carpets. There are many [Carpet Cleaning companies in Baltimore, MD](http://www.drimasters.net/service/md/carpet-cleaning) out there that make use of green cleaning products for the welfare of the carpets as well as of those who own it. These green cleaning agents are manufactured with naturally occurring substances, which are non-toxic in nature and are not harmful to the fabric.
+
+Whenever carpet cleaning is on your agenda, it is imperative to keep your flooring and furniture safe and secure. If it is at all possible, you should move your furniture away from the carpet whenever you are planning to clean your carpet. Perpetually try to stick to the instructions given by the carpet manufacturer to clean it. These instructions might go a long way in helping you to maintain your carpet.
+
+Water extraction is perhaps the most used cleaning method when it comes to carpet. This system is also known as steam cleaning. This process usually involves the injection of the cleaning solution into a well-vacuumed carpet so as to extract the dampened dirt with steam. Cleaning usually ensures that your carpet is thoroughly and efficiently, and no dirt or dust remains on it, or any bad odor stays in it.
+
+We also provide free estimates, and we would love to suggest you more on Carpet Cleaning Services In Baltimore MD. Just give us a call at **800-897-4032** or Drop an e-mail.
+
+**Article Source:** [http://www.drimasters.net/blog/what-are-you-going-do-while-cleaning-carpet-baltimore-md](http://www.drimasters.net/blog/what-are-you-going-do-while-cleaning-carpet-baltimore-md)
