@@ -1,6 +1,6 @@
 ![Carpet  Cleaning Columbia](http://www.drimasters.net/sites/default/files/styles/service_main/public/services/carpet-cleaning_0.jpg)
 
-The frequency of carpet cleaning, i.e., How often you should clean your carpet?, depends on quite a few factors and situations. Each household or family usually has a different time gap for professional or DIY carpet cleaning processes. For example, a family that has not kids or pets, does not smoke or does not stay at home for long, can [go for Columbia carpet cleaning](http://www.drimasters.net/service/md/carpet-cleaning) once every year. Then again, if you have kids at home, or pets, or are in the habit of smoking, then your carpet is in dire need of regular cleaning.
+The frequency of carpet cleaning, i.e., How often you should clean your carpet?, depends on quite a few factors and situations. Each household or family usually has a different time gap for professional or DIY carpet cleaning processes. For example, a family that has not kids or pets, does not smoke or does not stay at home for long, can [go for Columbia carpet cleaning](http://www.drimasters.net/service/md/carpet-cleaning/columbia) once every year. Then again, if you have kids at home, or pets, or are in the habit of smoking, then your carpet is in dire need of regular cleaning.
 
 Let us now take a look at the various factors and situations that help you to decide how frequently your carpet needs to be cleaned. Read on to find out more.
 
