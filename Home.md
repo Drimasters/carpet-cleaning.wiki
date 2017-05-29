@@ -8,7 +8,7 @@ You shouldn’t have waited for the annual cleaning until late fall or winter.
 
 How is your life with the soiled and smelly carpet? There are chances that you have had it like that for more than six months. You knew you should have had them cleaned in early Fall but no! You had to wait for the busiest period when carpet cleaning prices are exorbitantly high due to the massive amount of people who are just like you and want their carpets cleaned just before the guests start arriving.
 
-Don’t feel bad. It’s basic human behavior to put things off until last. Let’s discuss how you can still save the day. Obviously, you need to find a cleaning company. Good news is that there are plenty of [contractors that offer carpet cleaning in Baltimore](http://www.drimasters.net/service/md/carpet-cleaning). But how’re you going to find a good one at a good price? 
+Don’t feel bad. It’s basic human behavior to put things off until last. Let’s discuss how you can still save the day. Obviously, you need to find a cleaning company. Good news is that there are plenty of [contractors that offer carpet cleaning in Baltimore](http://www.drimasters.net/service/md/carpet-cleaning/baltimore). But how’re you going to find a good one at a good price? 
 
 **A few basic things you need to understand**
 
