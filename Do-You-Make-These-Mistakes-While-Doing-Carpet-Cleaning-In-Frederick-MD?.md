@@ -18,6 +18,6 @@ You may be at home and busy with your housework, or your kids, or some work you 
 
 Usually, people use dish-washing detergent and water to remove stains from their carpets. But when the quantity of water used is too high, your carpet may go through a new set of problems. The stain can spread quite quickly when too much water is used, which is a big problem on your part. Excess water might also cause mold to grow on the carpet. So try to use just the right amount of water to clean your carpet to avoid any such debacles.
 
-We also provide free estimates, and we would love to suggest you more on [Carpet Cleaning Services In Frederick MD](http://www.drimasters.net/service/md/carpet-cleaning). Just give us a call at 800-897-4032 or Drop an e-mail.
+We also provide free estimates, and we would love to suggest you more on [Carpet Cleaning Services In Frederick MD](http://www.drimasters.net/service/md/carpet-cleaning/frederick). Just give us a call at 800-897-4032 or Drop an e-mail.
 
 **Article Source:** [http://www.drimasters.net/blog/do-you-make-these-mistakes-while-doing-carpet-cleaning-frederick-md](http://www.drimasters.net/blog/do-you-make-these-mistakes-while-doing-carpet-cleaning-frederick-md)
