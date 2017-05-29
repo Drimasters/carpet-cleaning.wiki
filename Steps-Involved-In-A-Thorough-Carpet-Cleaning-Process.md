@@ -24,4 +24,4 @@ After you’ve done proper research and hired a good company, you can still keep
 
 A company does a final inspection after this. That’s pretty much what a carpet cleaning process involves. Note that description of point 6 and point 8 is loosely based on hot water extraction method. It may differ if some other carpet cleaning method is used.
 
-If you’re looking for a professional Manassas carpet cleaning company, look for Drimasters that’s a family owned business running strong since decades based on excellent service and great results.
+If you’re looking for a professional Manassas carpet cleaning company, look for Dri-Masters that’s a family owned business running strong since decades based on excellent service and great results.
