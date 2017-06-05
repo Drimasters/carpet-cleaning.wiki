@@ -20,7 +20,7 @@ After you’ve done proper research and hired a good company, you can still keep
 
 **7. Post-inspection:** Extraction is pretty much the biggest time consuming task and the actual task in the carpet cleaning process. After that carpet is inspected for any spots that may have been left behind or not thoroughly cleaned.
 
-**8. Drying:** After this carpet is left to dry. Since the climate is hot and humid for the most part of the year, [carpet cleaning in Manassas](http://www.drimasters.net/service/va/carpet-cleaning/manassas) could be difficult. Hence, several steps are taken according to the cleaning technique and the company that’s working on the task to facilitate the process. Grooming of fibers is often done during this time.
+**8. Drying:** After this carpet is left to dry. Since the climate is hot and humid for the most part of the year, [carpet cleaning in Manassas](http://www.drimasters.net/service/va/carpet-cleaning) could be difficult. Hence, several steps are taken according to the cleaning technique and the company that’s working on the task to facilitate the process. Grooming of fibers is often done during this time.
 
 A company does a final inspection after this. That’s pretty much what a carpet cleaning process involves. Note that description of point 6 and point 8 is loosely based on hot water extraction method. It may differ if some other carpet cleaning method is used.
 
